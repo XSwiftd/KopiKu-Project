@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KopiKu - Premium Coffee Experience</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <h1 class="logo">Kopi<span>Ku</span></h1>
+                <div class="logo-subtitle">Premium Coffee</div>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#order" class="nav-link order-btn">Order Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2 class="hero-title">Experience The Art of <span>Coffee</span></h2>
+                    <p class="hero-subtitle">Crafting exceptional coffee experiences in the heart of Yogyakarta since 2010</p>
+                    <div class="hero-buttons">
+                        <a href="#menu" class="btn btn-primary">View Menu <i class="fas fa-arrow-right"></i></a>
+                        <a href="#about" class="btn btn-outline">Our Story</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Coffee Varieties</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">12</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5k+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu section-padding" id="menu">
+            <div class="section-header">
+                <h2 class="section-title">Our <span>Specialty</span> Menu</h2>
+                <p class="section-subtitle">Carefully crafted beverages made with premium ingredients</p>
+            </div>
+
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All Items</button>
+                <button class="filter-btn" data-filter="coffee">Coffee</button>
+                <button class="filter-btn" data-filter="non-coffee">Non-Coffee</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="snack">Snacks</button>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Coffee Items -->
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="img/espresso.jpg" alt="Espresso">
+                        <span class="menu-badge">Best Seller</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Espresso</h3>
+                        <p>Rich and bold coffee with a distinctive aroma and crema</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 15.000</span>
+                            <button class="add-to-cart" data-item="Espresso" data-price="15000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="img/latte.jpg" alt="Latte">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Latte</h3>
+                        <p>Smooth coffee with steamed milk and a light layer of foam</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 20.000</span>
+                            <button class="add-to-cart" data-item="Latte" data-price="20000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="img/capu.jpg" alt="Cappuccino">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Cappuccino</h3>
+                        <p>Equal parts espresso, steamed milk, and thick milk foam</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 22.000</span>
+                            <button class="add-to-cart" data-item="Cappuccino" data-price="22000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="img/ameri.jpg" alt="Americano">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Americano</h3>
+                        <p>Espresso diluted with hot water for a lighter taste</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 18.000</span>
+                            <button class="add-to-cart" data-item="Americano" data-price="18000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="coffee">
+                    <div class="menu-card-img">
+                        <img src="img/mocha.jpg" alt="Mocha">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Mocha</h3>
+                        <p>Espresso with chocolate syrup and steamed milk</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 25.000</span>
+                            <button class="add-to-cart" data-item="Mocha" data-price="25000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Non-Coffee Items -->
+                <div class="menu-card" data-category="non-coffee">
+                    <div class="menu-card-img">
+                        <img src="img/iced-coffee.jpg" alt="Iced Coffee">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Iced Coffee</h3>
+                        <p>Chilled coffee served with ice, refreshing and smooth</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 20.000</span>
+                            <button class="add-to-cart" data-item="Iced Coffee" data-price="20000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="non-coffee">
+                    <div class="menu-card-img">
+                        <img src="img/matcha.jpg" alt="Matcha Latte">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Matcha Latte</h3>
+                        <p>Japanese green tea powder with steamed milk</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 23.000</span>
+                            <button class="add-to-cart" data-item="Matcha Latte" data-price="23000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="non-coffee">
+                    <div class="menu-card-img">
+                        <img src="img/chocolate.jpg" alt="Hot Chocolate">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Hot Chocolate</h3>
+                        <p>Rich, creamy chocolate drink topped with whipped cream</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 19.000</span>
+                            <button class="add-to-cart" data-item="Hot Chocolate" data-price="19000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Food Items -->
+                <div class="menu-card" data-category="food">
+                    <div class="menu-card-img">
+                        <img src="img/croissant.jpg" alt="Croissant">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky, buttery pastry perfect for breakfast</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 12.000</span>
+                            <button class="add-to-cart" data-item="Butter Croissant" data-price="12000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="food">
+                    <div class="menu-card-img">
+                        <img src="img/sandwich.jpg" alt="Sandwich">
+                        <span class="menu-badge">New</span>
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Club Sandwich</h3>
+                        <p>Triple-decker sandwich with fresh vegetables and chicken</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 25.000</span>
+                            <button class="add-to-cart" data-item="Club Sandwich" data-price="25000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-card" data-category="food">
+                    <div class="menu-card-img">
+                        <img src="img/nasgor.jpg" alt="Nasi Goreng">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Nasi Goreng Special</h3>
+                        <p>Indonesian fried rice with special seasoning and toppings</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 30.000</span>
+                            <button class="add-to-cart" data-item="Nasi Goreng Special" data-price="30000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Snack Items -->
+                <div class="menu-card" data-category="snack">
+                    <div class="menu-card-img">
+                        <img src="img/muffin.jpg" alt="Muffin">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Blueberry Muffin</h3>
+                        <p>Soft muffin filled with fresh blueberries</p>
+                        <div class="menu-card-footer">
+                            <span class="price">Rp 15.000</span>
+                            <button class="add-to-cart" data-item="Blueberry Muffin" data-price="15000">
+                                <i class="fas fa-plus"></i> Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-cta">
+                <p>Want to see our full menu?</p>
+                <a href="#contact" class="btn btn-secondary">Download Full Menu <i class="fas fa-download"></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section-padding" id="about">
+            <div class="section-header">
+                <h2 class="section-title">Our <span>Story</span></h2>
+                <p class="section-subtitle">From bean to cup, we're passionate about every detail</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to KopiKu</h3>
+                    <p>Established in 2010, KopiKu began as a small coffee cart in the streets of Yogyakarta. Our founder, a third-generation coffee roaster, dreamed of bringing specialty coffee to the local community.</p>
+                    <p>Today, we've grown into a beloved coffee destination, but our commitment remains the same: to serve exceptional coffee in a warm, welcoming environment where every customer feels at home.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-seedling"></i>
+                            <h4>Ethically Sourced Beans</h4>
+                            <p>We partner directly with farmers who practice sustainable agriculture.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-fire"></i>
+                            <h4>Artisanal Roasting</h4>
+                            <p>Each batch is carefully roasted in-house to highlight unique flavors.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h4>Community Focused</h4>
+                            <p>We host weekly events and support local artists and musicians.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="img/about-coffee.jpg" alt="Coffee Preparation">
+                        <div class="experience-badge">
+                            <span>12</span>
+                            <small>Years of Excellence</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-stats">
+                <div class="stat-card">
+                    <i class="fas fa-coffee"></i>
+                    <h3>50+</h3>
+                    <p>Coffee Varieties</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <h3>5,000+</h3>
+                    <p>Happy Customers</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-award"></i>
+                    <h3>12</h3>
+                    <p>Awards Won</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>100%</h3>
+                    <p>Organic Beans</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section-padding" id="contact">
+            <div class="section-header">
+                <h2 class="section-title">Visit <span>Us</span></h2>
+                <p class="section-subtitle">We'd love to brew a cup for you</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Our Location</h4>
+                            <p>Jl. Coffee Street No. 123<br>Sleman, Yogyakarta 55281</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Friday: 7:00 AM - 11:00 PM</p>
+                            <p>Saturday - Sunday: 8:00 AM - 12:00 AM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-text">
+                            <h4>Contact Info</h4>
+                            <p>Phone: (0274) 123-4567</p>
+                            <p>WhatsApp: 0812-3456-7890</p>
+                            <p>Email: hello@kopiku.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>Interactive map would be displayed here</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Cart Modal -->
+        <div class="cart-modal" id="cartModal">
+            <div class="cart-content">
+                <div class="cart-header">
+                    <h3>Your Order</h3>
+                    <button class="close-cart">&times;</button>
+                </div>
+                <div class="cart-items">
+                    <!-- Cart items will be added here dynamically -->
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span class="total-price">Rp 0</span>
+                    </div>
+                    <button class="btn btn-primary checkout-btn">Checkout</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Cart Icon -->
+        <div class="cart-icon" id="cartIcon">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count">0</span>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <h3>Kopi<span>Ku</span></h3>
+                    <p>Premium Coffee Experience</p>
+                </div>
+                <p class="footer-description">A cozy corner in Yogyakarta where coffee meets community. We're passionate about serving the finest coffee and creating memorable experiences.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Our Menu</h4>
+                <ul>
+                    <li><a href="#menu" data-filter="coffee">Coffee</a></li>
+                    <li><a href="#menu" data-filter="non-coffee">Non-Coffee Drinks</a></li>
+                    <li><a href="#menu" data-filter="food">Food</a></li>
+                    <li><a href="#menu" data-filter="snack">Snacks</a></li>
+                    <li><a href="#">Seasonal Specials</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Sleman, Yogyakarta</li>
+                    <li><i class="fas fa-phone-alt"></i> (0274) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> hello@kopiku.com</li>
+                    <li><i class="fas fa-clock"></i> 7:00 AM - 11:00 PM</li>
+                </ul>
+                <div class="newsletter">
+                    <h5>Subscribe to our newsletter</h5>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email" required>
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 KopiKu. All rights reserved. | Designed with <i class="fas fa-heart"></i> for coffee lovers</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
